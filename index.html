@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanhaleak Ocean | Junior Frontend Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Kanhaleak Ocean, a Junior Frontend Developer based in Phnom Penh, Cambodia, specializing in HTML, CSS, JavaScript and Angular."
+    />
+
+    <!-- Google Fonts: Sora (display/headings), Inter (body text), JetBrains Mono (code-style accents) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome icon library -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Project stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===================== HEADER / STICKY NAVIGATION ===================== -->
+    <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo" aria-label="Kanhaleak Ocean - home">
+          <span class="logo-mark">KO</span><span class="logo-dot">.</span>
+        </a>
+
+        <!-- Main navigation links -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="btn btn-primary btn-small nav-cta">Hire Me</a>
+
+        <!-- Hamburger button toggles the mobile menu -->
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="navLinks"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===================== HERO SECTION ===================== -->
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <!-- Left column: intro copy + CTAs -->
+          <div class="hero-text">
+            <p class="eyebrow">
+              <i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> Hi,
+              I'm
+            </p>
+            <h1 class="hero-name">Kanhaleak Ochan</h1>
+            <p class="hero-role">
+              <span id="typewriter"></span
+              ><span class="cursor" aria-hidden="true">&nbsp;</span>
+            </p>
+            <p class="hero-intro">
+              I'm a motivated Junior Frontend Developer who enjoys building
+              clean, responsive, and user-friendly websites. Currently
+              sharpening my skills in HTML, CSS, JavaScript, Angular, PHP, C#
+              and SQL — and looking for an internship where I can learn from a
+              professional team and ship real features.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+                View My Projects
+              </a>
+              <a
+                href="assets/Kanhaleak_Ocean_CV.pdf"
+                class="btn btn-outline"
+                download
+              >
+                <i
+                  class="fa-solid fa-arrow-down-to-line"
+                  aria-hidden="true"
+                ></i>
+                Download CV
+              </a>
+            </div>
+
+            <!-- Quick social links -->
+            <div class="hero-socials">
+              <a
+                href="https://github.com/kanhaleak-ocean"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub profile"
+                ><i class="fa-brands fa-github"></i
+              ></a>
+              <a
+                href="https://linkedin.com/in/kanhaleak-ocean"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn profile"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="mailto:kanhaleak.dev@example.com"
+                aria-label="Send an email"
+                ><i class="fa-solid fa-envelope"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Right column: profile placeholder + signature "code window" element -->
+          <div class="hero-visual">
+            <div class="status-badge">
+              <span class="status-dot"></span> Available for internship
+            </div>
+
+            <!-- Stylized code editor card: a developer's "profile photo" written the way a frontend dev would -->
+            <div class="code-window">
+              <div class="code-window-header">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="code-window-title">profile.js</span>
+              </div>
+              <pre
+                class="code-window-body"
+              ><code><span class="tok-kw">const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-key">name</span>: <span class="tok-str">"Kanhaleak Ocean"</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">"Junior Frontend Developer"</span>,
+  <span class="tok-key">location</span>: <span class="tok-str">"Phnom Penh, KH"</span>,
+  <span class="tok-key">stack</span>: [<span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>, <span class="tok-str">"JS"</span>, <span class="tok-str">"Angular"</span>],
+  <span class="tok-key">learning</span>: [<span class="tok-str">"PHP"</span>, <span class="tok-str">"SQL Server"</span>],
+  <span class="tok-key">openToInternship</span>: <span class="tok-bool">true</span>,
+};</code></pre>
+            </div>
+
+            <!-- Profile image placeholder: a circular initials avatar -->
+            <div class="avatar-badge" aria-label="Profile photo placeholder">
+              <span>KO</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ABOUT SECTION ===================== -->
+      <section class="section about" id="about">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">About Me</span>
+            <h2>Get to know me a little better</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-text reveal">
+              <p>
+                I am a motivated Junior Frontend Developer who enjoys building
+                clean, responsive, and user-friendly websites. I am currently
+                improving my skills in
+                <strong>HTML, CSS, JavaScript, Angular, PHP, C#, and SQL</strong
+                >. I am looking for a Frontend Developer internship where I can
+                learn from a professional team and contribute to real projects.
+              </p>
+              <p>
+                I like turning a design into a working interface, paying
+                attention to spacing, accessibility and the small interactions
+                that make a site feel polished. Outside of coursework, I build
+                personal projects to practice connecting frontend pages to real
+                data and APIs.
+              </p>
+
+              <ul class="quick-facts">
+                <li>
+                  <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                  Based in Phnom Penh, Cambodia
+                </li>
+                <li>
+                  <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                  Information Technology Student
+                </li>
+                <li>
+                  <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                  Seeking a Frontend Developer internship
+                </li>
+              </ul>
+            </div>
+
+            <div class="about-side reveal">
+              <h3 class="about-side-title">
+                <i class="fa-solid fa-bolt" aria-hidden="true"></i> Currently
+                learning
+              </h3>
+              <div class="tag-cloud">
+                <span class="tag">Angular</span>
+                <span class="tag">PHP</span>
+                <span class="tag">C#</span>
+                <span class="tag">SQL Server</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">Figma</span>
+              </div>
+
+              <div class="about-mini-stats">
+                <div class="mini-stat">
+                  <span class="mini-stat-number">3</span>
+                  <span class="mini-stat-label">Projects built</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-number">10+</span>
+                  <span class="mini-stat-label">Tools &amp; technologies</span>
+                </div>
+                <div class="mini-stat">
+                  <span class="mini-stat-number">100%</span>
+                  <span class="mini-stat-label">Ready to learn</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SKILLS SECTION ===================== -->
+      <section class="section skills" id="skills">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">Skills</span>
+            <h2>What I work with</h2>
+            <p class="section-sub">
+              Technologies and tools I use to design and build interfaces.
+            </p>
+          </div>
+
+          <!-- Each skill card stores its proficiency in data-level, read by script.js to animate the bar -->
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-html5" aria-hidden="true"></i
+                ><span>HTML5</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-css3-alt" aria-hidden="true"></i
+                ><span>CSS3</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="85"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-js" aria-hidden="true"></i
+                ><span>JavaScript</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="75"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i
+                  class="fa-solid fa-mobile-screen-button"
+                  aria-hidden="true"
+                ></i
+                ><span>Responsive Design</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-bootstrap" aria-hidden="true"></i
+                ><span>Bootstrap</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="75"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-angular" aria-hidden="true"></i
+                ><span>Angular</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="60"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-git-alt" aria-hidden="true"></i
+                ><span>Git &amp; GitHub</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="70"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-php" aria-hidden="true"></i
+                ><span>PHP Basics</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="55"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-solid fa-database" aria-hidden="true"></i
+                ><span>MySQL / SQL Server</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="60"></div>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <div class="skill-head">
+                <i class="fa-brands fa-figma" aria-hidden="true"></i
+                ><span>Figma Basics</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-bar-fill" data-level="50"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROJECTS SECTION ===================== -->
+      <section class="section projects" id="projects">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">Projects</span>
+            <h2>Things I've built</h2>
+            <p class="section-sub">
+              A few projects from coursework and self-study that I'm proud of.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card reveal">
+              <div class="project-thumb thumb-1">
+                <span class="project-tag">Web App</span>
+                <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              </div>
+              <div class="project-body">
+                <h3>LookME Clothing Store Website</h3>
+                <p>
+                  A responsive fashion e-commerce website with a navigation bar,
+                  product cards, a search bar and a shopping cart UI, built to
+                  feel comfortable on any screen size.
+                </p>
+                <div class="tech-tags">
+                  <span class="tech-tag">HTML</span>
+                  <span class="tech-tag">CSS</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kanhaleak-ocean"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><i class="fa-brands fa-github" aria-hidden="true"></i> View
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card reveal">
+              <div class="project-thumb thumb-2">
+                <span class="project-tag">Desktop App</span>
+                <i class="fa-solid fa-book" aria-hidden="true"></i>
+              </div>
+              <div class="project-body">
+                <h3>Bookshop Management System</h3>
+                <p>
+                  A desktop application for managing books, stock levels,
+                  sellers and admin roles, with a SQL Server database behind a
+                  C# Windows interface.
+                </p>
+                <div class="tech-tags">
+                  <span class="tech-tag">C#</span>
+                  <span class="tech-tag">SQL Server</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kanhaleak-ocean"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><i class="fa-brands fa-github" aria-hidden="true"></i> View
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card reveal">
+              <div class="project-thumb thumb-3">
+                <span class="project-tag">System</span>
+                <i class="fa-solid fa-user-graduate" aria-hidden="true"></i>
+              </div>
+              <div class="project-body">
+                <h3>Student Management System</h3>
+                <p>
+                  A system to manage students, subjects, users and login roles,
+                  written with object-oriented Python and simple file/database
+                  management.
+                </p>
+                <div class="tech-tags">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">OOP</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/kanhaleak-ocean"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    ><i class="fa-brands fa-github" aria-hidden="true"></i> View
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== EXPERIENCE & EDUCATION TIMELINE ===================== -->
+      <section class="section experience" id="experience">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">Journey</span>
+            <h2>Experience &amp; Education</h2>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item reveal">
+              <div class="timeline-marker">
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
+              </div>
+              <div class="timeline-content">
+                <span class="timeline-type">Experience</span>
+                <h3>Frontend Developer — Student Project</h3>
+                <p>
+                  Built responsive websites and user interfaces for school and
+                  personal projects. Practiced connecting frontend pages with
+                  PHP APIs and databases to handle real data instead of static
+                  mock-ups.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item reveal">
+              <div class="timeline-marker">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              </div>
+              <div class="timeline-content">
+                <span class="timeline-type">Education</span>
+                <h3>Information Technology Student</h3>
+                <p>
+                  Focused coursework on Web Development, Programming, Database
+                  Systems and Software Development — building the foundation
+                  behind the projects in this portfolio.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ===================== CONTACT SECTION ===================== -->
+      <section class="section contact" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="eyebrow">Contact</span>
+            <h2>Let's build something together</h2>
+            <p class="section-sub">
+              Have an internship opening or a question about my work? My inbox
+              is open.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <a class="contact-item" href="mailto:kanhaleak.dev@example.com">
+                <span class="contact-icon"
+                  ><i class="fa-solid fa-envelope" aria-hidden="true"></i
+                ></span>
+                <span>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">kanhaleak.dev@example.com</span>
+                </span>
+              </a>
+              <a class="contact-item" href="tel:+85512345678">
+                <span class="contact-icon"
+                  ><i class="fa-solid fa-phone" aria-hidden="true"></i
+                ></span>
+                <span>
+                  <span class="contact-label">Phone</span>
+                  <span class="contact-value">+855 12 345 678</span>
+                </span>
+              </a>
+              <div class="contact-item">
+                <span class="contact-icon"
+                  ><i class="fa-solid fa-location-dot" aria-hidden="true"></i
+                ></span>
+                <span>
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Phnom Penh, Cambodia</span>
+                </span>
+              </div>
+
+              <div class="contact-socials">
+                <a
+                  href="https://github.com/kanhaleak-ocean"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub profile"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a
+                  href="https://linkedin.com/in/kanhaleak-ocean"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn profile"
+                  ><i class="fa-brands fa-linkedin-in"></i
+                ></a>
+              </div>
+            </div>
+
+            <!-- Contact form: handled client-side in script.js (no backend in this demo) -->
+            <form class="contact-form reveal" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your full name"
+                  required
+                />
+                <span class="form-error" id="nameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+                <span class="form-error" id="emailError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Tell me about the role or say hello..."
+                  required
+                ></textarea>
+                <span class="form-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send
+                Message
+              </button>
+
+              <p
+                class="form-status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-brand">
+          <a href="#home" class="logo logo-footer">
+            <span class="logo-mark">KO</span><span class="logo-dot">.</span>
+          </a>
+          <p>Junior Frontend Developer based in Phnom Penh, Cambodia.</p>
+        </div>
+
+        <div class="footer-socials">
+          <a
+            href="https://github.com/kanhaleak-ocean"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub profile"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://linkedin.com/in/kanhaleak-ocean"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn profile"
+            ><i class="fa-brands fa-linkedin-in"></i
+          ></a>
+          <a href="mailto:kanhaleak.dev@example.com" aria-label="Send an email"
+            ><i class="fa-solid fa-envelope"></i
+          ></a>
+        </div>
+      </div>
+      <p class="footer-bottom">
+        &copy; <span id="year"></span> Kanhaleak Ocean. Built with HTML, CSS
+        &amp; JavaScript.
+      </p>
+    </footer>
+
+    <!-- Back-to-top button, revealed via JS once the user scrolls down -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
